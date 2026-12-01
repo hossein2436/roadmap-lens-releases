@@ -1,9 +1,9 @@
 {
-  "build": 35,
-  "version": "2.35",
-  "file": "lens-35.js",
-  "sha256": "20caf6763249a79447524f9dc048125d6bf1a39e45dc3c9e61e5d77e35b51e07",
+  "build": 36,
+  "version": "2.36",
+  "file": "lens-36.js",
+  "sha256": "95670871ee292bf324137a1cb157638adcfb8f50f195838a7ec239ecfc0c0849",
   "minShell": 3,
-  "publishedAt": "2026-12-01T09:03:49.281Z",
-  "sig": "hUkx/eSyPmU3okHWuynXcTRk2jKSaQCA6jnS/GkNdw7lCudPydby90Vyov+n97e5W0XtcyelgOawdFLqKX4a9w=="
+  "publishedAt": "2026-12-01T11:38:42.717Z",
+  "sig": "v4u+NVPD11mz3JW+AbYw2k2weG904TZO0TwWD54eJNsirADDNDEhZiVYQ3UhOjNN/WphLUOUThltY1xmjW3+EQ=="
 }
